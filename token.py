@@ -5,6 +5,6 @@ class Token:
         self.literal = literal
         self.line = line
 
-    def toString():
+    def toString(self):
         return f"Type: {self.type} Lexeme: {self.lexeme} Literal: {self.literal} Line: {self.line}"
 

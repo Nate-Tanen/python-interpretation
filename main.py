@@ -1,5 +1,6 @@
 import sys
-from error
+import error
+from scanner import Scanner
 
 def main():
     argv = sys.argv
@@ -20,6 +21,7 @@ def runFile(path):
         sys.exit(65)
 
 def runPrompt():
+    #possibly add EOF error support with a try/except for ending REPL support
     while True:
         line = input("> ")
         if line == None:
@@ -33,7 +35,7 @@ def run(source):
     tokens = scanner.scanTokens()
 
     for token in tokens:
-        print(token)
+        print(token.toString())
 
     
 
